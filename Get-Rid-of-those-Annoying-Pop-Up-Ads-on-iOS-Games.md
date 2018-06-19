@@ -5,7 +5,7 @@ Your friend just told you about an awesome new game on the App Store, and you ma
 
 If you’re like me, you gracefully exit the app and delete it. However, like the majority of people, it’s also possible you just accept it as an annoyance, and move on with the game.   Turns out though, there’s a simple way to block those nasty ads when you play your game.  
 
-### How to turn off Iphone
+### Instructions to Disable Ads
 1. Go to the Settings App
 
 2. Click on Cellular 
