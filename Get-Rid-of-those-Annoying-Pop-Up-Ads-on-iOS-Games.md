@@ -1,4 +1,4 @@
-Your friend just told you about an awesome new game on the App Store, and you make your way to the App Store to check it out yourself. You play the first round - “hmm, I think this is alright” and you hit the restart button, and POP! There begins a 20 second ad with a video for another addictive game app. 
+Your friend just told you about an awesome new game on the App Store, and you make your way to the App Store to check it out yourself. You play the first round - “hmm, I think this is alright” and you hit the restart button, and POP, there begins a 20 second ad with a video for another addictive game app. 
 
 
 [Screen Recording Here](https://github.com/rlingineni/scratchpad/blob/master/lifehacker/IMG_2376.MOV)
