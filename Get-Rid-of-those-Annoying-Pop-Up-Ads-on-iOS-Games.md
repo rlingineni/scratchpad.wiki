@@ -1,6 +1,7 @@
 Your friend just told you about an awesome new game on the App Store, and you make your way to the App Store to check it out yourself. You play the first round - “hmm, I think this is alright” and you hit the restart button, and POP! There begins a 20 second ad with a video for another addictive game app. 
 
 
+[Video](https://github.com/rlingineni/scratchpad/blob/master/lifehacker/IMG_2376.MOV)
 
 If you’re like me, you gracefully exit the app and delete it. However, like the majority of people, it’s also possible you just accept it as an annoyance, and move on with the game.   Turns out though, there’s a simple way to block those nasty ads when you play your game.  
 
